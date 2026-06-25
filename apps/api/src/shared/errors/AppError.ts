@@ -1,0 +1,40 @@
+export class AppError extends Error {
+  constructor(
+    public readonly message: string,
+    public readonly statusCode: number = 400,
+    public readonly code: string = 'BAD_REQUEST'
+  ) {
+    super(message)
+    this.name = this.constructor.name
+  }
+}
+
+export class NotFoundError extends AppError {
+  constructor(resource: string) {
+    super(`${resource} not found`, 404, 'NOT_FOUND')
+  }
+}
+
+export class UnauthorizedError extends AppError {
+  constructor() {
+    super('Unauthorized', 401, 'UNAUTHORIZED')
+  }
+}
+
+export class ForbiddenError extends AppError {
+  constructor() {
+    super('Forbidden', 403, 'FORBIDDEN')
+  }
+}
+
+export class ConflictError extends AppError {
+  constructor(message: string) {
+    super(message, 409, 'CONFLICT')
+  }
+}
+
+export class ValidationError extends AppError {
+  constructor(message: string) {
+    super(message, 422, 'VALIDATION_ERROR')
+  }
+}
