@@ -1,8 +1,8 @@
-# FlowMind 🧠
+# FlowMind IA 
 
 > **AI-Native Scalable Project Management Platform**
 
-**FlowMind** é uma plataforma de gerenciamento de projetos orientada por IA, construída com foco em **arquitetura escalável**, **resiliência** e **design de sistemas modernos**.
+**FlowMind IA** é uma plataforma de gerenciamento de projetos orientada por IA, construída com foco em **arquitetura escalável**, **resiliência** e **design de sistemas modernos**.
 
 Pense em uma mistura entre **Jira**, **Linear** e agentes de IA especializados.
 
@@ -439,18 +439,11 @@ http://localhost:3001
 
 ## 🖼 Screenshots
 
-### Landing Page
-
-*Add screenshot here*
 
 ### Dashboard
 
-*Add screenshot here*
-
-### AI Insights Panel
-
-*Add screenshot here*
-
+*<img width="1920" height="900" alt="print screen_flowmind" src="https://github.com/user-attachments/assets/6da96c8f-1a1f-4d44-8317-88168b4b67a6" />
+*
 ---
 
 ## 🔮 Future Improvements
@@ -471,7 +464,7 @@ Roadmap planejado:
 
 ## 💡 Why This Project Exists
 
-FlowMind foi criado para demonstrar capacidade em:
+FlowMind IA foi criado para demonstrar capacidade em:
 
 * software architecture
 * system design
