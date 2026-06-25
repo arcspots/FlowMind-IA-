@@ -161,28 +161,57 @@ flowchart TD
 ## 📁 Project Structure
 
 ```bash id="a2"
-flowmind/
+flowmind IA /
 ├── apps/
 │   ├── api/
 │   │   └── src/
 │   │       ├── application/
 │   │       │   └── use-cases/
+│   │       │       └── CreateTask/
+│   │       │           ├── CreateTaskUseCase.ts
+│   │       │           └── CreateTaskUseCase.spec.ts
 │   │       ├── domain/
 │   │       │   ├── entities/
-│   │       │   ├── events/
+│   │       │   │   ├── Task.ts
+│   │       │   │   └── Project.ts
 │   │       │   └── repositories/
+│   │       │       ├── ITaskRepository.ts
+│   │       │       └── IProjectRepository.ts
 │   │       ├── infrastructure/
 │   │       │   ├── ai/
+│   │       │   │   ├── agents/
+│   │       │   │   │   ├── EstimatorAgent.ts
+│   │       │   │   │   └── BlockerDetectorAgent.ts
+│   │       │   │   └── AiWorker.ts
 │   │       │   ├── database/
+│   │       │   │   ├── prisma/
+│   │       │   │   │   └── schema.prisma
+│   │       │   │   └── repositories/
+│   │       │   │       └── PrismaTaskRepository.ts
 │   │       │   └── queue/
+│   │       │       └── BullMQService.ts
 │   │       ├── presentation/
 │   │       │   └── http/
-│   │       └── shared/
-│   │
+│   │       │       ├── controllers/
+│   │       │       │   └── TaskController.ts
+│   │       │       └── routes/
+│   │       │           └── taskRoutes.ts
+│   │       ├── shared/
+│   │       │   ├── errors/
+│   │       │   │   └── AppError.ts
+│   │       │   └── utils/
+│   │       │       ├── env.ts
+│   │       │       └── logger.ts
+│   │       └── server.ts
 │   └── web/
 │       └── src/
 │           └── app/
-│
+│               ├── dashboard/
+│               │   └── page.tsx
+│               ├── layout.tsx
+│               └── page.tsx
+├── docker-compose.yml
+├── turbo.json
 └── package.json
 ```
 
